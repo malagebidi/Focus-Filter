@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: gpT0iXIqt73fvtFvyzeCGw
-! Version: 2.0.3.6
+! Checksum: 2Hhmpges4n9s9GnbIYospg
+! Version: 2.0.3.7
 ! Title: Focus Filter
 ! Description: A Focus Filter for AdGuard that remove recommended feeds, distracting elements, and "doom-scrolling" traps from various websites.
-! Last modified: 2026-11-28T16:47:32+08:00
+! Last modified: 2026-11-29T18:04:26+08:00
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/malagebidi/Focus-Filter
 ! License: https://github.com/malagebidi/Focus-Filter/blob/main/LICENSE
@@ -88,6 +88,7 @@ jd.com,jd.hk##.search_coupon_tip
 jd.com,jd.hk##.site-mail
 live.bilibili.com###brush-prompt
 live.bilibili.com###chat-history-list:style(height: 100% !important)
+live.bilibili.com###relocated-cards-area
 live.bilibili.com###room-background-vm
 live.bilibili.com###shop-popover-vm
 live.bilibili.com###sidebar-vm
