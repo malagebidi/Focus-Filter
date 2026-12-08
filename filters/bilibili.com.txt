@@ -21,6 +21,8 @@ bilibili.com##span.new-icon
 bilibili.com##.red-point
 ! 顶部导航栏头像hover界面的大会员广告
 bilibili.com##.vip-entry-containter
+! 视频缩略图上的流量统计
+bilibili.com##.bili-video-card__stats--left:style(opacity:0)
 ! 首页视频流的全部内容
 bilibili.com##.feed2
 ! 首页视频流中的广告
