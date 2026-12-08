@@ -9,6 +9,11 @@ m.bilibili.com#%#//scriptlet('remove-attr', 'placeholder', 'input[type="search"]
 m.bilibili.com##.m-search-hot
 ! 首页频道导航栏
 m.bilibili.com##.channel-menu
+! 视频缩略图上的流量统计
+m.bilibili.com##.v-card__stats
+m.bilibili.com##.gsl-poster-tips-view
+m.bilibili.com##.gsl-poster-tips-dm
+m.bilibili.com##.count > .left:style(opacity:0)
 ! 首页所有视频
 m.bilibili.com##.m-home
 ! 视频播放器质量切换按钮
