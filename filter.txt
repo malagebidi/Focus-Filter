@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: ITVIsxxhI0MMOy8NoL7xFA
-! Version: 2.0.3.8
+! Checksum: lRf6VZ+VZ37h5l6DpS3oEg
+! Version: 2.0.3.9
 ! Title: Focus Filter
 ! Description: A Focus Filter for AdGuard that remove recommended feeds, distracting elements, and "doom-scrolling" traps from various websites.
-! Last modified: 2026-12-08T20:18:31+08:00
+! Last modified: 2026-12-08T20:26:01+08:00
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/malagebidi/Focus-Filter
 ! License: https://github.com/malagebidi/Focus-Filter/blob/main/LICENSE
@@ -119,10 +119,13 @@ live.kuaishou.com##[class="foot"][data-gift-enabled="true"]
 m.bilibili.com##.bottom-tab
 m.bilibili.com##.caution-dialog
 m.bilibili.com##.channel-menu
+m.bilibili.com##.count > .left:style(opacity:0)
 m.bilibili.com##.fixed-openapp
 m.bilibili.com##.gsl-buffer-app
 m.bilibili.com##.gsl-control-btn-quality
 m.bilibili.com##.gsl-end
+m.bilibili.com##.gsl-poster-tips-dm
+m.bilibili.com##.gsl-poster-tips-view
 m.bilibili.com##.m-event-related
 m.bilibili.com##.m-footer
 m.bilibili.com##.m-home
@@ -134,6 +137,7 @@ m.bilibili.com##.right > .face:style(margin-right: 0 !important)
 m.bilibili.com##.right > .m-nav-openapp
 m.bilibili.com##.slot-wrap
 m.bilibili.com##.title + m-open-app
+m.bilibili.com##.v-card__stats
 m.bilibili.com##.video-list > .card-box > .v-card--ogv:nth-child(n+7)
 m.bilibili.com##.video-list > .card-box > .v-card:nth-child(n+11)
 m.bilibili.com##.video-list:style(margin-bottom: 0 !important)
