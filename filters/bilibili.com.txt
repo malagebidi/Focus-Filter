@@ -67,6 +67,8 @@ bilibili.com##.bpx-player-top-wrap
 bilibili.com##.activity-m-v1.act-now
 ! 个人页右下角浮动按钮
 bilibili.com##.space-float
+! 直播首页横向长条轮播广告
+live.bilibili.com###blive-home .yl-skeleton:has(> .bg-tv-bg)
 ! 直播首页右侧浮动栏
 live.bilibili.com##.flying-vm
 ! 直播首页上部背景大图
