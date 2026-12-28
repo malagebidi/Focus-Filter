@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: oZVw8GtCnQS9BNvK7EADPg
-! Version: 2.0.3.10
+! Checksum: Cfr6Jh/Nos5dc/fPE5I60g
+! Version: 2.0.3.11
 ! Title: Focus Filter
 ! Description: A Focus Filter for AdGuard that remove recommended feeds, distracting elements, and "doom-scrolling" traps from various websites.
-! Last modified: 2026-12-20T10:08:32+08:00
+! Last modified: 2026-12-28T15:19:02+08:00
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/malagebidi/Focus-Filter
 ! License: https://github.com/malagebidi/Focus-Filter/blob/main/LICENSE
@@ -68,6 +68,7 @@ douyu.com##div[class^="snapbar__"]
 douyu.com#%#//scriptlet('remove-attr', 'placeholder', 'input[type="text"]')
 e-hentai.org##.gl1t:has(a:contains(/AI Generated/i))
 e-hentai.org##tr:has(a:contains(/AI Generated/i))
+eporner.com###relateddiv
 jable.tv###flag-form+section
 jable.tv##.right-sidebar
 jable.tv##div:has(a[href="https://fuu78.com/"])
