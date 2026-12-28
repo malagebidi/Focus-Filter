@@ -2,3 +2,5 @@
 eporner.com###relateddiv
 ! 播放页相关播放列表
 eporner.com###inplaylistsdiv
+! 播放页播放器宽度和页面对齐
+eporner.com###moviexxx:style(max-width: initial !important; max-height: initial !important)
